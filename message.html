@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            overflow-y: hidden;
+        }
+
+        .board {
+            display: flex;
+        }
+
+        .board img {
+            width: 50px;
+            margin-left: 60px;
+        }
+
+        .board input {
+            width: 270px;
+            height: 34px;
+            margin-top: 8px;
+            border: none;
+            background-color: RGB(237, 243, 248);
+            font-size: 16px;
+            font-weight: 400;
+            font-family: system-ui;
+            padding-left: 20px;
+        }
+
+        nav {
+            display: flex;
+            /* flex-direction: row; */
+        }
+
+        .icons {
+            display: flex;
+            margin-left: 100px;
+            gap: 30px;
+            margin-top: 8px;
+            /* text-decoration: none; */
+        }
+
+        .icons .text {
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+        }
+
+        .icons .buss {
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+            margin-left: 60px;
+        }
+
+        .icons .getbox {
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+            margin-left: 30px;
+        }
+
+        .icons .mine {
+            text-decoration: none;
+        }
+
+        .mine img {
+            width: 25px;
+            border-radius: 50%;
+            /* margin-left: 5px; */
+
+        }
+
+        .mine p {
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+        }
+
+        .bigdiv {
+            display: flex;
+        }
+
+        .section1 {
+            width: 68%;
+            height: 90vh;
+            background-color: whitesmoke;
+            box-sizing: border-box;
+        }
+
+        .section2 {
+            width: 32%;
+            height: 90vh;
+            background-color: whitesmoke;
+            box-sizing: border-box;
+        }
+
+        .div1 {
+            width: 93%;
+            height: 125vh;
+            background-color: white;
+            box-sizing: border-box;
+            border-radius: 10px;
+            margin-top: 27px;
+            margin-left: 60px;
+        }
+
+        .men {
+            display: flex;
+        }
+
+        .men h1 {
+            font-size: 16px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-top: 20px;
+            margin-left: 20px;
+
+        }
+
+        .men .search {
+            display: flex;
+            margin-top: 20px;
+            margin-left: 8px;
+            width: 220px;
+            height: 30px;
+            background-color: RGB(237, 243, 248);
+            border: none;
+        }
+
+        .search img {
+            padding-left: 6px;
+            padding-top: 3px;
+        }
+
+        .search p {
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            /* color: rgb(0,0,0,0.6); */
+            padding-top: 5px;
+            padding-left: 6px;
+            /* background-color: RGB(237, 243, 248); */
+            border: none;
+        }
+
+        .men .horiz {
+            margin-top: 20px;
+            margin-left: 397px;
+        }
+
+        .men .edit {
+            margin-top: 20px;
+            margin-left: auto;
+        }
+
+        .her hr {
+            border: none;
+            border-bottom: 1px solid gainsboro;
+            margin-top: 6px;
+        }
+
+        .div2 {
+            display: flex;
+        }
+
+        .div2 .focus {
+            border-radius: 60px;
+            width: 110px;
+            background-color: RGB(0, 76, 51);
+            color: white;
+            height: 40px;
+            border: none;
+            font-size: 16px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-top: 15px;
+            margin-left: 10px;
+        }
+
+        .div2 .read {
+            border-radius: 60px;
+            width: 80px;
+            background-color: white;
+            color: black;
+            height: 40px;
+            border: 1px solid gainsboro;
+            font-size: 16px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-left: 20px;
+            margin-top: 15px;
+        }
+
+        .div2 .connect {
+            border-radius: 60px;
+            width: 150px;
+            background-color: white;
+            color: black;
+            height: 40px;
+            border: 1px solid gainsboro;
+            font-size: 16px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-left: 10px;
+            margin-top: 15px;
+        }
+
+        .div2 .mail {
+            border-radius: 60px;
+            width: 70px;
+            background-color: white;
+            color: black;
+            height: 40px;
+            border: 1px solid gainsboro;
+            font-size: 16px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-left: 10px;
+            margin-top: 15px;
+        }
+
+        .div2 .star {
+            border-radius: 60px;
+            width: 90px;
+            background-color: white;
+            color: black;
+            height: 40px;
+            border: 1px solid gainsboro;
+            font-size: 16px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-left: 10px;
+            margin-top: 15px;
+        }
+
+        .kristen {
+            width: 40%;
+            height: 80vh;
+            background-color: white;
+            border: 1px solid gainsboro;
+        }
+
+        .six {
+            display: flex;
+        }
+
+        .direct {
+            width: 60%;
+            height: 80vh;
+            background-color: white;
+            border: 1px solid gainsboro;
+        }
+
+        .kat img {
+            border-radius: 50%;
+            width: 60px;
+            margin-top: 20px;
+            margin-left: 15px;
+        }
+
+        .pinned {
+            display: flex;
+            background-color: RGB(237, 243, 248);
+        }
+
+        .cop .name {
+            margin-top: 19px;
+            margin-left: 5px;
+            font-size: 16px;
+            font-family: system-ui;
+            font-weight: 400;
+
+        }
+
+        .cop .offer {
+            font-size: 16px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-left: 5px;
+            /* color: rgb(0,0,0, 0.6 ); */
+        }
+
+        .cop .small {
+            font-size: 14px;
+            font-family: system-ui;
+            font-weight: 400;
+            margin-left: 5px;
+            color: rgb(0, 0, 0, 0.6);
+        }
+
+        .div3 h2 {
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-left: 8px;
+            margin-top: 8px;
+        }
+
+        .div4 p {
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            /* margin-top: 8px; */
+            margin-left: 8px;
+        }
+        .cargo{
+            display: flex;
+        }
+        .horizon img{
+            margin-left: 40px;
+        }
+        .his hr{
+            border: none;
+            border-bottom: 1px solid gainsboro;
+            margin-top: 3px;
+        }
+        .div5{
+            display: flex;
+            background-color: RGB(248, 250, 253);
+        }
+        .div5 p{
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-left: 10px;
+        }
+        .div5 time{
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-left: 340px;
+        }
+        .viju img{
+            border-radius: 50%;
+            width: 40px;
+            margin-top: 20px;
+            margin-left: 15px;
+        }
+        .div6{
+            display: flex;
+        }
+        .pod{
+            display: flex;
+        }
+        .pod img{
+            width: 30px;
+            height: 20px;
+            margin-top: 28px;
+        }
+        .pod p{
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-top: 28px;
+        }
+        .pod time{
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 28px;
+            color: rgb(0, 0, 0, 0.6);
+        }
+        .div7 p{
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-left: 87px;
+        }
+        .div8 p{
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-left: 87px; 
+            margin-top: 20px;
+        }
+        .div9 p{
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-left: 87px; 
+            margin-top: 20px;
+        }
+        .div10{
+            display: flex;
+        }
+        .div10 .learn{
+            font-size: 16px;
+            font-weight: 600;
+            font-family: system-ui;
+            color: RGB(10, 102, 194);
+            border-radius: 48px;
+            border: 1.5px solid RGB(10, 102, 194);
+            background-color: white;
+            width: 180px;
+            height: 30px;
+            margin-top: 15px;
+            margin-left: 87px;
+        }
+        .div10 .not{
+            font-size: 16px;
+            font-weight: 600;
+            font-family: system-ui;
+            color: RGB(10, 102, 194);
+            border-radius: 48px;
+            border: 1.5px solid RGB(10, 102, 194);
+            background-color: white;
+            width: 130px;
+            margin-top: 15px;
+            margin-left: 10px;
+        }
+        .div11 img{
+            margin-left: 30px;
+            margin-top: 20px;
+        }
+        .info span {
+            display: flex;
+            margin-left: 100px;
+            margin-top: 20px;
+        }
+        .info .ass {
+            margin-left: 12px;
+        }
+        .policy .terms {
+            display: flex;
+            margin-left: 107px;
+        }
+        .ads {
+            margin-left: 12px;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 7px;
+        }
+        .choice {
+            display: flex;
+            /* margin-top: 7px; */
+        }
+        .choice p {
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 7px;
+        }
+        .choice img {
+            margin-top: 3px;
+        }
+        .sip p {
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+        }
+        .victor {
+            display: flex;
+        }
+
+        .sing p {
+            margin-left: 100px;
+            margin-top: 5px;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+        }
+        .swap {
+            display: flex;
+        }
+
+        .swap p {
+            margin-left: 15px;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 5px;
+        }
+
+        .swap img {
+            margin-top: 3px;
+        }
+        .get {
+            display: flex;
+        }
+        .dope {
+            margin-left: 100px;
+            margin-top: 5px;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+        }
+
+        .more {
+            margin-left: 17px;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 5px;
+        }
+
+        .lastdiv {
+            display: flex;
+        }
+        .lastdiv img {
+            width: 60px;
+            margin-left: 100px;
+            margin-top: 15px;
+        }
+
+        .lastdiv p {
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 14px;
+            margin-left: 8px;
+        }
+        .icons .message{
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+            border-bottom: 2px solid black ; 
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <div class="mydiv">
+            <nav>
+                <div class="board">
+                    <img src="download link.png" alt="">
+                    <input type="text" placeholder="Search">
+
+                </div>
+                <div class="icons">
+                    <a href="" class="text">
+                        <span class="material-symbols-outlined">home</span>
+                        <p>Home</p>
+                    </a>
+                    <a href="" class="text">
+                        <span class="material-symbols-outlined">supervisor_account</span>
+                        <p>My network</p>
+                    </a>
+
+
+                    <a href="" class="text">
+                        <span class="material-symbols-outlined">business_center</span>
+                        <p>Jobs</p>
+                    </a>
+
+                    <a href="" class="message">
+                        <span class="material-symbols-outlined">sms</span>
+                        <p>Messaging</p>
+                    </a>
+
+                    <a href="notificatiom.html" class="text">
+                        <span class="material-symbols-outlined">notifications</span>
+                        <p>Notification</p>
+                    </a>
+                    <a href="" class="mine">
+                        <img src="picture.jpeg" alt="">
+                        <p>Me</p>
+                    </a>
+                    <a href="" class="buss">
+                        <span class="material-symbols-outlined">apps</span>
+                        <p>For Business</p>
+                    </a>
+                    <a href="" class="getbox">
+                        <span class="material-symbols-outlined" style="color: orange">check_box_outline_blank</span>
+                        <p>Try Premium for NGN0</p>
+                    </a>
+
+                </div>
+            </nav>
+        </div>
+        <div class="bigdiv">
+            <section class="section1">
+                <div class="div1">
+                    <div class="men">
+                        <h1>Messaging</h1>
+                        <button class="search"><img src="search_18dp_5F6368_FILL0_wght400_GRAD0_opsz20.svg" alt="">
+                            <p>Search messages</p>
+                        </button>
+                        <div class="horiz">
+                            <img src="more_horiz_24dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                        </div>
+                        <div class="edit">
+                            <img src="edit_square_24dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                        </div>
+
+
+                    </div>
+                    <div class="her">
+                        <hr>
+                    </div>
+                    <div class="div2">
+                        <button class="focus">Focused</button>
+                        <button class="read">Unread</button>
+                        <button class="connect">My Connection</button>
+                        <button class="mail">InMail</button>
+                        <button class="star">Starred</button>
+                    </div>
+                    <div class="her">
+                        <hr>
+                    </div>
+                    <div class="six">
+                        <div class="kristen">
+                            <div class="pinned">
+                                <div class="kat">
+                                    <img src="kristen.jpeg" alt="">
+                                </div>
+                                <span class="cop">
+                                    <p class="name">Kristen j.</p>
+                                    <p class="offer">linkedin Offer</p>
+                                    <p class="small">Hi Victor, Are you <br>currently exploring new..</p>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="direct">
+                            <div class="div3">
+                                <h2>Kristen j.</h2>
+                            </div>
+                            <div class="cargo">
+                                <div class="div4">
+                                    <p>Director of Member Support @ LinkedIn | Leadership, Customer Servi..</p>
+                                </div>
+                                <div class="horizon">
+                                    <img src="more_horiz_24dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                                </div>
+                            </div>
+                            <div class="his">
+                                <hr>
+                            </div>
+                            <div class="div5">
+                               <p>linkedin offer</p>
+                               <time datetime="">Jul 28</time>
+                            </div>
+                            <div class="div6">
+                               <div class="viju">
+                                  <img src="kristen.jpeg" alt="">
+                               </div>
+                               <div class="pod">
+                                   <p>Kristen j.</p>
+                                   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvHVbWSt6ATp5XPM2pobjzXSE9z6nvYZUzTQ&s" alt="">
+                                   <time datetime="">2:58PM</time>
+                               </div>
+                               
+                            </div>
+                            <div class="div7">
+                                <p>Hi Victor,</p>
+                            </div>
+                            <div class="div8">
+                                <p>Are you currently exploring new job opportunities?
+                                </p>
+
+                            </div>
+                            <div class="div9">
+                                <p>If so, I can introduce you to some of Linkedin’s tools to help with your search.</p>
+                            </div>
+                            <div class="div10">
+                               <button class="learn">I'd like to learn more!</button>
+                               <button class="not">Not right now</button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <section class="section2">
+                <div class="div11">
+                   <img src="finalist.jpeg" alt="">
+                </div>
+                <div class="info">
+                    <span class="sip">
+                        <p>About</p>
+                        <p class="ass">Accesibility</p>
+                        <p class="ass">Help centre</p>
+                    </span>
+                    </ul>
+                </div>
+                <div class="policy">
+                    <span class="terms">
+                        <div class="choice">
+                            <p>Privacy & Terms</p>
+                            <img src="arrow_drop_down_24dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                        </div>
+                        <p class="ads">Ad choice</p>
+                    </span>
+                </div>
+                <div class="sample">
+                    <span class="victor">
+                        <div class="sing">
+                            <p>Advertising</p>
+                        </div>
+
+                        <div class="swap">
+                            <p>Business Services</p>
+                            <img src="arrow_drop_down_24dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                        </div>
+                    </span>
+                    <span class="get">
+                        <p class="dope">Get the Linkedin app</p>
+                        <p class="more">More</p>
+                    </span>
+                </div>
+                <div class="lastdiv">
+                    <img src="LinkedIn_logo.svg" alt="">
+                    <p>Linkedin Corporation</p>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>

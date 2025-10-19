@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .board {
+            display: flex;
+        }
+
+        .board img {
+            width: 50px;
+            margin-left: 60px;
+        }
+
+        .board input {
+            width: 270px;
+            height: 34px;
+            margin-top: 8px;
+            border: none;
+            background-color: RGB(237, 243, 248);
+            font-size: 16px;
+            font-weight: 400;
+            font-family: system-ui;
+            padding-left: 20px;
+        }
+
+        nav {
+            display: flex;
+        }
+
+        .icons {
+            display: flex;
+            margin-left: 100px;
+            gap: 30px;
+            margin-top: 8px;
+            /* text-decoration: none; */
+        }
+
+        .icons .text {
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+        }
+        .icons .notify{
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+            border-bottom: 2px solid black ; 
+        }
+
+        .icons .buss {
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+            margin-left: 60px;
+        }
+
+        .icons .getbox {
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+            margin-left: 30px;
+        }
+
+        .icons .mine {
+            text-decoration: none;
+        }
+
+        .mine img {
+            width: 25px;
+            border-radius: 50%;
+            /* margin-left: 5px; */
+
+        }
+
+        .mine p {
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+        }
+
+        .bigdiv {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .section1 {
+            width: 23%;
+            height: 110vh;
+            background-color: whitesmoke;
+            box-sizing: border-box;
+        }
+
+        .section2 {
+            width: 48%;
+            height: 110vh;
+            background-color: whitesmoke;
+            box-sizing: border-box;
+        }
+
+        .section3 {
+            width: 29%;
+            height: 110vh;
+            background-color: whitesmoke;
+            box-sizing: border-box;
+        }
+
+        .manage {
+            width: 78%;
+            height: 18vh;
+            background-color: white;
+            box-sizing: border-box;
+            margin-top: 20px;
+            margin-left: 48px;
+            border-radius: 10px;
+            border: 1px solid gainsboro;
+        }
+
+        .mad h1 {
+            margin-left: 15px;
+            margin-top: 20px;
+            font-size: 16px;
+            font-weight: 600;
+            font-family: system-ui;
+        }
+
+        /* .div2{
+            margin-left: 15px;
+            margin-top: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            font-family: system-ui;  */
+
+        .set p {
+            margin-top: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-left: 20px;
+            text-decoration: none;
+            color: blue;
+        }
+
+        .bag {
+            width: 96%;
+            height: 11vh;
+            background-color: white;
+            box-sizing: border-box;
+            margin-top: 20px;
+            margin-left: 10px;
+            border-radius: 10px;
+            border: 1px solid gainsboro;
+        }
+
+        .div2 {
+            display: flex;
+        }
+
+        .circle button {
+            margin-top: 15px;
+            margin-left: 18px;
+            border-radius: 60px;
+            width: 50px;
+            height: 35px;
+            border: none;
+            background-color: RGB(0, 76, 51);
+            color: white;
+            font-size: 16px;
+            font-family: system-ui;
+            font-weight: 600;
+        }
+
+        .post button {
+            margin-top: 15px;
+            margin-left: 10px;
+            border-radius: 60px;
+            width: 95px;
+            height: 35px;
+            font-size: 16px;
+            font-family: system-ui;
+            font-weight: 600;
+            border: 1px solid gainsboro;
+            background-color: white;
+        }
+
+        .ment button {
+            margin-top: 15px;
+            margin-left: 10px;
+            border-radius: 60px;
+            width: 95px;
+            height: 35px;
+            font-size: 16px;
+            font-family: system-ui;
+            font-weight: 600;
+            border: 1px solid gainsboro;
+            background-color: white;
+        }
+
+        .list {
+            width: 96%;
+            height: 90vh;
+            background-color: white;
+            box-sizing: border-box;
+            margin-top: 10px;
+            margin-left: 10px;
+            border-radius: 10px;
+            border: 1px solid gainsboro;
+        }
+
+        .graph {
+            display: flex;
+            /* background-color: lightseagreen; */
+        }
+
+        .port img {
+            width: 60px;
+            margin-top: 25px;
+            margin-left: 28px;
+        }
+
+        .call {
+            display: flex;
+        }
+
+        .call .niger {
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-top: 22px;
+            margin-left: 6px;
+        }
+
+        .call .mode {
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 22px;
+            margin-left: 5px;
+            /* color: RGBA(0, 0, 0, 0.6); */
+        }
+
+        .call time {
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 22px;
+            margin-left: 85px;
+            color: RGBA(0, 0, 0, 0.6);
+        }
+
+        .tom {
+            display: flex;
+        }
+
+        .tom p {
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            /* margin-top: 22px; */
+            margin-left: 6px;
+            /* color: RGBA(0, 0, 0, 0.6); */
+        }
+
+        .tom img {
+            margin-left: 100px;
+            /* margin-top: 5px; */
+        }
+
+        .link p {
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-left: 6px;
+            /* color: RGBA(0, 0, 0, 0.6); */
+        }
+
+        .cort hr {
+            border: none;
+            border-bottom: 1px solid gainsboro;
+            margin-top: 8px;
+        }
+        .soft img{
+            width: 50px;
+            margin-top: 15px;
+            margin-left: 28px;
+        }
+        .gap{
+            display: flex;
+            /* background-color: lightseagreen; */
+            /* background-color: cover; */
+        }
+        .div5{
+            display: flex;
+        }
+        .div5 .part1{
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-top: 22px;
+            margin-left: 6px;
+        }
+        .div5 .part2{
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 22px;
+            margin-left: 6px;
+            /* color: RGBA(0, 0, 0, 0.6); */
+        }
+        .div5 .part3{
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-top: 22px;
+            margin-left: 6px;
+        }
+        .div5 time{
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 22px;
+            margin-left: 145px;
+            color: RGBA(0, 0, 0, 0.6);
+        }
+        .div6{
+            display: flex;
+        }
+        .div6 img{
+            margin-left: 350px;
+        }
+        .div6 button{
+            border-radius: 60px;
+            border: 1.5px solid RGB(10, 102, 194);
+            width: 110px;
+            height: 32px;
+            /* padding-top: 15px; */
+            margin-left: 8px;
+            background-color: white;
+            margin-left: 80px;
+            margin-bottom: 10px;
+        }
+        .div6 button p{
+            font-size: 16px;
+            font-family: system-ui;
+            font-weight: 600;
+            color: RGB(10, 102, 194);
+            /* margin-left: 40px; */
+
+        }
+        .plot{
+            display: flex;
+        }
+        .div7 img{
+            width: 60px; 
+            margin-top: 15px;
+            margin-left: 20px;
+        }
+        .bat{
+            display: flex;
+        }
+        .bat .trend{
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 24px;
+            margin-left: 5px;
+        }
+        .bat .vac{
+            font-size: 16px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-top: 22px;
+            margin-left: 5px;
+        }
+        .bat .ways{
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 24px;
+            margin-left: 5px;
+        }
+        .bat time{
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 22px;
+            margin-left: 48px;
+            color: RGBA(0, 0, 0, 0.6);
+        }
+        .frame img {
+            margin-left: 25px;
+            margin-top: 20px;
+            border-radius: 12px;
+        }
+
+        .info span {
+            display: flex;
+            margin-left: 100px;
+            margin-top: 20px;
+        }
+
+        .info .ass {
+            margin-left: 12px;
+        }
+
+        .policy .terms {
+            display: flex;
+            margin-left: 107px;
+        }
+        .ads {
+            margin-left: 12px;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 7px;
+        }
+
+
+        .choice {
+            display: flex;
+            /* margin-top: 7px; */
+        }
+
+        .choice p {
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 7px;
+        }
+
+        .choice img {
+            margin-top: 3px;
+        }
+
+        .sip p {
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+        }
+
+        .victor {
+            display: flex;
+        }
+
+        .sing p {
+            margin-left: 100px;
+            margin-top: 5px;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+        }
+        .swap {
+            display: flex;
+        }
+
+        .swap p {
+            margin-left: 15px;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 5px;
+        }
+
+        .swap img {
+            margin-top: 3px;
+        }
+
+        .get {
+            display: flex;
+        }
+
+        .dope {
+            margin-left: 100px;
+            margin-top: 5px;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+        }
+
+        .more {
+            margin-left: 17px;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 5px;
+        }
+
+        .lastdiv {
+            display: flex;
+        }
+
+        .lastdiv img {
+            width: 60px;
+            margin-left: 100px;
+            margin-top: 15px;
+        }
+        .lastdiv p {
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 14px;
+            margin-left: 8px;
+        }
+        .bua{
+            display: flex;
+        }
+        .bua img{
+            width: 50px;
+            margin-top: 8px;
+            margin-left: 20px;
+        }
+        .bua p{
+            margin-top: 23px;
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-left: 8px;
+        }
+        .bua time{
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 22px;
+            margin-left: 230px;
+            color: RGBA(0, 0, 0, 0.6);
+        }
+        
+    </style>
+</head>
+
+<body>
+    <main>
+        <div class="mydiv">
+            <nav>
+                <div class="board">
+                    <img src="download link.png" alt="">
+                    <input type="text" placeholder="Search">
+
+                </div>
+                <div class="icons">
+                    <a href="" class="text">
+                        <span class="material-symbols-outlined">home</span>
+                        <p>Home</p>
+                    </a>
+                    <a href="" class="text">
+                        <span class="material-symbols-outlined">supervisor_account</span>
+                        <p>My network</p>
+                    </a>
+
+
+                    <a href="" class="text">
+                        <span class="material-symbols-outlined">business_center</span>
+                        <p>Jobs</p>
+                    </a>
+
+                    <a href="" class="text">
+                        <span class="material-symbols-outlined">sms</span>
+                        <p>Messaging</p>
+                    </a>
+
+                    <a href="" class="notify">
+                        <span class="material-symbols-outlined">notifications</span>
+                        <p>Notification</p>
+                    </a>
+                    <a href="" class="mine">
+                        <img src="picture.jpeg" alt="">
+                        <p>Me</p>
+                    </a>
+                    <a href="" class="buss">
+                        <span class="material-symbols-outlined">apps</span>
+                        <p>For Business</p>
+                    </a>
+                    <a href="" class="getbox">
+                        <span class="material-symbols-outlined" style="color: orange;">check_box_outline_blank</span>
+                        <p>Try Premium for NGN0</p>
+                    </a>
+                </div>
+            </nav>
+        </div>
+        <div class="bigdiv">
+            <section class="section1">
+                <div class="manage">
+                    <!-- <span> -->
+                        <div class="mad">
+                            <h1>Manage your<br>Notification</h1>
+                        </div>
+
+                        <div class="set">
+                            <p>View Settings</p>
+                        </div>
+                    <!-- </span> -->
+
+                </div>
+
+
+            </section>
+            <section class="section2">
+                <div class="bag">
+                    <div class="div2">
+                        <div class="circle">
+                            <button>All</button>
+                        </div>
+                        <div class="post">
+                            <button>My posts</button>
+                        </div>
+                        <div class="ment">
+                            <button>Mentions</button>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="list">
+                    <div class="graph">
+                        <div class="port">
+                            <img src="job_vacancies_in_nigeria_logo.jpeg" alt="">
+                        </div>
+                        <span class="tin">
+                            <div class="call">
+                                <p class="niger">Career Opportunities In Nigeria</p>
+                                <p class="mode">posted:NEW JOB UPDATE: </p>
+                                <time datetime="">3h</time>
+                            </div>
+
+                            <div class="tom">
+                                <p>Data Analyst at Lumos Nigeria... click here to apply now</p>
+                                <img src="more_horiz_24dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                            </div>
+                            <div class="link">
+                                <p>https.//link.in/dyp7x5ti Join us on Telegram for exciting jo..</p>
+                                
+
+                            </div>
+
+                        </span>
+
+
+                    </div>
+                    <div class="cort">
+                        <hr>
+                    </div>
+                    <div class="gap">
+                        <div class="soft">
+                            <img src="software logo.jpeg" alt="">
+                        </div>
+                        <span class="crib">
+                            <div class="div5">
+                              <p class="part1">software developer:30+</p>
+                              <p class="part2">Opportunities in</p>
+                              <p class="part3">Nigeria</p>
+                              <time datetime="">5h</time>
+                            </div>
+                            
+                        </span>
+                    </div>
+                    <div class="div6">
+                        <button><p>View jobs</p></button>
+                        <img src="more_horiz_24dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                    </div>
+                    <div class="cort">
+                        <hr>
+                    </div>
+                    <div class="plot">
+                      <div class="div7">
+                          <img src="jobnetworknigeria_logo.jpeg" alt="">
+                      </div>
+                       <span>
+                        <div class="bat">
+                            <p class="trend">Trending post from</p>
+                            <p class="vac">Job Vacancies in Nigeria: </p>
+                            <p class="ways">9 best employee</p>
+                            <time datetime="">3h</time>
+                        </div>
+                       </span>
+                    </div>
+                    <div class="cort">
+                        <hr>
+                    </div>
+                    <div class="bua">
+                       <img src="bua_international_limited_logo.jpeg" alt="">
+                       <p>You appeared in one search this week</p>
+                       <time datetime="">2d</time>
+                    </div>
+
+                </div>
+            </section>
+            <section class="section3">
+                <div class="frame">
+                    <img src="iphone work.png" alt="">
+                </div>
+                <div class="info">
+                    <span class="sip">
+                        <p>About</p>
+                        <p class="ass">Accesibility</p>
+                        <p class="ass">Help centre</p>
+                    </span>
+                    
+                </div>
+                <div class="policy">
+                    <span class="terms">
+                        <div class="choice">
+                            <p>Privacy & Terms</p>
+                            <img src="arrow_drop_down_24dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                        </div>
+                        <p class="ads">Ad choice</p>
+                    </span>
+                </div>
+                <div class="sample">
+                    <span class="victor">
+                        <div class="sing">
+                            <p>Advertising</p>
+                        </div>
+
+                        <div class="swap">
+                            <p>Business Services</p>
+                            <img src="arrow_drop_down_24dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                        </div>
+                    </span>
+                    <span class="get">
+                        <p class="dope">Get the Linkedin app</p>
+                        <p class="more">More</p>
+                    </span>
+                </div>
+                <div class="lastdiv">
+                    <img src="LinkedIn_logo.svg" alt="">
+                    <p>Linkedin Corporation</p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+</body>
+
+</html>

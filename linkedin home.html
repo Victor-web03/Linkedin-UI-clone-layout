@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .board {
+            display: flex;
+        }
+
+        .board img {
+            width: 50px;
+            margin-left: 60px;
+        }
+
+        .board input {
+            width: 270px;
+            height: 34px;
+            margin-top: 8px;
+            border: none;
+            background-color: RGB(237, 243, 248);
+            font-size: 16px;
+            font-weight: 400;
+            font-family: system-ui;
+            padding-left: 20px;
+        }
+
+        nav {
+            display: flex;
+            /* flex-direction: row; */
+        }
+
+        .icons {
+            display: flex;
+            margin-left: 100px;
+            gap: 30px;
+            margin-top: 8px;
+            /* text-decoration: none; */
+        }
+
+        .icons .text {
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+        }
+        .icons .buss{
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+            margin-left: 40px;
+        }
+        .icons .home{
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+            margin-left: 60px;
+            /* text-decoration: underline; */
+            border-bottom: 2px solid black ;
+            
+
+        }
+        .icons .getbox{
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+            margin-left: 5px;
+        }    
+        .icons .material-symbols-outlined{
+            color: black;
+        }
+
+
+        .bigdiv {
+            display: flex;
+            flex-direction: row;
+            overflow: hidden;
+            /* color: whitesmoke; */
+        }
+
+        .section1 {
+            width: 25%;
+            height: 134vh;
+            background-color: whitesmoke;
+            box-sizing: border-box;
+        }
+
+        .section2 {
+            width: 50%;
+            height: 134vh;
+            background-color: whitesmoke;
+            margin: 0;
+            padding: 0;
+            /* overflow: hidden; */
+        }
+
+        .section3 {
+            width: 25%;
+            height: 134vh;
+            background-color: whitesmoke;
+            overflow: hidden;
+        }
+
+        .parent {
+            width: 70%;
+            margin-left: 60px;
+            margin-top: 25px;
+            border-radius: 12px;
+            height: 53vh;
+            border-radius: 2px solid whitesmoke;
+            background-color: white;
+
+
+        }
+
+        .step {
+            width: 70%;
+            margin-left: 60px;
+            margin-top: 8px;
+            border-radius: 12px;
+            height: 26vh;
+            border: 2px solid whitesmoke;
+            background-color: white;
+        }
+
+        .first-image img {
+            width: 225px;
+            z-index: -2;
+            border-radius: 8px;
+            height: 60px;
+            border-bottom-left-radius: 0px;
+            border-bottom-right-radius: 0px;
+
+
+        }
+
+        .second-image img {
+            width: 70px;
+            border-radius: 50%;
+            margin-left: 80px;
+            margin-top: -50px;
+        }
+
+        .bio h3 {
+            font-size: 16px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-left: 60px;
+            margin-top: 10px;
+        }
+
+        .bio h3:hover {
+            text-decoration: underline;
+            /* text-decoration: blue; */
+        }
+
+        .bio p {
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.6);
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .bio hr {
+            border: none;
+            border-bottom: 1.5px solid whitesmoke;
+            margin-top: 15px;
+        }
+
+        .phrase:hover {
+            background-color: RGBA(140, 140, 140, 0.1);
+            ;
+        }
+
+        .phrase .one {
+            font-size: 12px;
+            font-weight: 600;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.6);
+            margin-left: 20px;
+            margin-top: 8px;
+        }
+
+        .phrase .two {
+            font-size: 12px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-left: 20px;
+        }
+
+        .phrase hr {
+            border: none;
+            border-bottom: 1.5px solid whitesmoke;
+            margin-top: 15px;
+        }
+
+        .lastdiv:hover {
+            background-color: RGBA(140, 140, 140, 0.1);
+            ;
+        }
+
+        .lastdiv h3 {
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-left: 10px;
+            margin-top: 8px;
+        }
+
+
+        .lastdiv span {
+            font-size: 12px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-left: 20px;
+        }
+
+        .lastdiv span:hover {
+            color: blue;
+        }
+
+        .lastdiv hr {
+            border: none;
+            border-bottom: 1.5px solid whitesmoke;
+            margin-top: 15px;
+        }
+
+        .save {
+            display: flex;
+        }
+
+        .save .material-symbols-outlined {
+            width: 40px;
+            margin-left: 15px;
+            margin-top: 8px;
+        }
+
+        .save .item {
+            font-size: 12px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-top: 15px;
+            margin-right: 8px;
+            text-decoration: none;
+            color: black;
+        }
+
+        .save .item:hover {
+            background-color: RGBA(140, 140, 140, 0.1);
+            ;
+        }
+
+        .press {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .press .bit {
+            font-size: 12px;
+            font-weight: 600;
+            font-family: system-ui;
+            color: RGB(0, 65, 130);
+            margin-left: 15px;
+            margin-top: 15px;
+            text-decoration: none;
+        }
+
+        .exit h2:hover {
+            text-decoration: underline;
+        }
+
+        .press .material-symbols-outlined {
+            margin-left: 140px;
+            margin-top: 15px;
+        }
+
+        .press .foll {
+            margin-bottom: 15px;
+        }
+
+        .exit hr {
+            border: none;
+            border-bottom: 1.5px solid whitesmoke;
+            margin-top: 15px;
+        }
+
+        .disc h3 {
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-left: 50px;
+            margin-top: 10px;
+        }
+
+        .disc h3:hover {
+            background-color: RGBA(140, 140, 140, 0.1);
+        }
+
+        .second {
+            width: 90%;
+            height: 22vh;
+            border-radius: 12px;
+            background-color: white;
+            border: 1px solid gainsboro;
+            margin-top: 20px;
+            margin-right: 20px;
+
+        }
+
+        .more img {
+            width: 50px;
+            border-radius: 50%;
+            margin-left: 15px;
+            margin-top: 15px;
+        }
+
+        .more {
+            display: flex;
+        }
+
+        .more button {
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+            margin-left: 15px;
+            border-radius: 60px;
+            margin-top: 15px;
+            width: 470px;
+            border: 1px solid gainsboro;
+            padding-right: 240px;
+            background-color: white;
+        }
+
+        .mode {
+            display: flex;
+            margin-left: 40px;
+            margin-top: 20px;
+            /* justify-content: space-evenly; */
+            gap: 10px;
+        }
+
+        .mode:hover {
+            background-color: RGBA(140, 140, 140, 0.1);
+        }
+
+        .mode .Media {
+            margin-top: 5px;
+            margin-top: 5px;
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+        }
+
+        .logo {
+            display: flex;
+        }
+
+        .calendar {
+            display: flex;
+            margin-left: 120px;
+            margin-top: 20px;
+            gap: 10px;
+        }
+
+        .calendar:hover {
+            background-color: RGBA(140, 140, 140, 0.1);
+        }
+
+        .calendar .Media {
+            margin-top: 5px;
+            margin-top: 5px;
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+        }
+
+        .news {
+            display: flex;
+            margin-left: 120px;
+            margin-top: 18px;
+            /* gap: 10px; */
+        }
+
+        .news .material-symbols-outlined {
+            margin-top: 6px;
+        }
+
+        .news:hover {
+            background-color: RGBA(140, 140, 140, 0.1);
+        }
+
+        .news .art {
+            margin-bottom: 4px;
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+            margin-left: 8px;
+        }
+
+        .career {
+            width: 90%;
+            height: 39vh;
+            border-radius: 12px;
+            background-color: white;
+            border: 1px solid gainsboro;
+            margin-top: 20px;
+            margin-right: 20px;
+        }
+
+        .port {
+            display: flex;
+        }
+
+        .port img {
+            width: 50px;
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .port .niger {
+            margin-top: 20px;
+            font-size: 14px;
+            font-family: system-ui;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+
+        .port .num {
+            margin-bottom: 20px;
+            margin-right: 60px;
+            margin-left: 10px;
+            font-size: 13px;
+            font-weight: 400;
+            color: RGBA(0, 0, 0, 0.6);
+        }
+
+        .hire .high {
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-left: 20px;
+            color: rgb(0, 0, 0, 0.9);
+        }
+
+        .field {
+            display: flex;
+        }
+
+        .field .sales {
+            margin-left: 20px;
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 10px;
+        }
+
+        .field span {
+            margin-left: 142px;
+            margin-top: 10px;
+            color: rgb(0, 0, 0, 0.6);
+        }
+
+        .coment {
+            display: flex;
+        }
+
+        .next {
+            display: flex;
+        }
+
+        .next img {
+            margin-left: 20px;
+            margin-top: 10px;
+            border-radius: 50%;
+            width: 15px;
+            background-color: rgb(163, 163, 247);
+            color: white;
+        }
+
+        .next p {
+            margin-top: 10px;
+            margin-left: 4px;
+        }
+
+        .tip {
+            display: flex;
+        }
+
+        /* .tip .like {
+            margin-left: 170px;
+            margin-top: 10px;
+        } */
+
+        .tip .bad {
+            margin-left: 470px;
+            margin-top: 10px;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+        }
+
+        .cort hr {
+            border: none;
+            border-bottom: 1px solid gainsboro;
+            margin-top: 8px;
+        }
+
+        .left {
+            display: flex;
+        }
+
+        .left:hover {
+            background-color: RGBA(140, 140, 140, 0.1);
+        }
+
+        .left img {
+            margin-left: 40px;
+            margin-top: 20px;
+        }
+
+        .left span {
+            margin-top: 28px;
+            margin-left: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+        }
+
+        .stop {
+            display: flex;
+        }
+
+        .middle {
+            display: flex;
+        }
+
+        .middle:hover {
+            background-color: RGBA(140, 140, 140, 0.1);
+        }
+
+        .middle img {
+            margin-top: 23px;
+            margin-left: 60px;
+        }
+
+        .middle span {
+            margin-top: 25px;
+            margin-left: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+        }
+
+        .upper {
+            display: flex;
+        }
+
+        .upper:hover {
+            background-color: RGBA(140, 140, 140, 0.1);
+        }
+
+        .upper img {
+            margin-top: 20px;
+            margin-left: 60px;
+        }
+
+        .upper span {
+            margin-top: 22px;
+            margin-left: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+        }
+
+        .send {
+            display: flex;
+        }
+
+        .send:hover {
+            background-color: RGBA(140, 140, 140, 0.1);
+        }
+
+        .send img {
+            margin-top: 20px;
+            margin-left: 60px;
+        }
+
+        .send span {
+            margin-top: 25px;
+            margin-left: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+            /* color: rgb(0, 0, 0, 0.6); */
+        }
+
+        .niger:hover {
+            text-decoration: underline;
+            color: blue;
+        }
+
+        .field span:hover {
+            text-decoration: underline;
+            color: blue;
+        }
+
+        .person {
+            width: 90%;
+            height: 67vh;
+            border-radius: 12px;
+            background-color: white;
+            border: 1px solid gainsboro;
+            margin-top: 10px;
+            margin-right: 20px;
+        }
+
+        .sector .lead {
+            font-size: 20px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-top: 30px;
+            margin-left: 100px;
+        }
+
+        .sector .face {
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            margin-left: 30px;
+            color: rgb(0, 0, 0, 0.6);
+        }
+
+
+        .section4 {
+            width: 28%;
+            margin-left: 20px;
+            margin-top: 20px;
+            border-radius: 12px;
+            height: 46vh;
+            border: 1.5px solid gainsboro;
+            background-color: white;
+        }
+
+        .dorcas img {
+            width: 158px;
+            z-index: -2;
+            border-radius: 8px;
+            height: 60px;
+            border-bottom-left-radius: 0px;
+            border-bottom-right-radius: 0px;
+        }
+
+        .girl img {
+            width: 90px;
+            border-radius: 50%;
+            margin-left: 35px;
+            margin-top: -50px;
+        }
+
+        .boxes {
+            display: flex;
+        }
+
+        .section5 {
+            width: 28%;
+            margin-left: 20px;
+            margin-top: 20px;
+            border-radius: 12px;
+            height: 46vh;
+            border: 1.5px solid gainsboro;
+            background-color: white;
+        }
+
+        .section6 {
+            width: 28%;
+            margin-left: 20px;
+            margin-top: 20px;
+            border-radius: 12px;
+            height: 46vh;
+            border: 1.5px solid gainsboro;
+            background-color: white;
+        }
+
+        .names p {
+            font-size: 14px;
+            font-family: system-ui;
+            font-weight: 600;
+            margin-left: 27px;
+            margin-top: 8px;
+        }
+
+        .names p:hover {
+            text-decoration: underline;
+        }
+
+        .profes .trol {
+            margin-left: 27px;
+            margin-top: 10px;
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+        }
+
+        .profes .gudy {
+            margin-left: 27px;
+            margin-top: 10px;
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+        }
+
+        .base p {
+            margin-left: 27px;
+            margin-top: 20px;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+        }
+
+        .fuck button {
+            font-size: 16px;
+            font-family: system-ui;
+            font-weight: 600;
+            color: blue;
+            background-color: white;
+            border-radius: 60px;
+            height: 30px;
+            margin-left: 20px;
+            margin-top: 19px;
+            width: 130px;
+            border: 1.5px solid blue;
+        }
+
+        .fuck button:hover {
+            background-color: RGBA(55, 143, 233, 0.1);
+        }
+
+        .dick img {
+            width: 158px;
+            z-index: -2;
+            border-radius: 8px;
+            height: 60px;
+            border-bottom-left-radius: 0px;
+            border-bottom-right-radius: 0px;
+        }
+
+        .bord img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-left: 35px;
+            margin-top: -57px;
+        }
+
+        .shit p {
+            font-size: 14px;
+            font-family: system-ui;
+            font-weight: 600;
+            margin-left: 27px;
+            margin-top: 8px;
+        }
+
+        .shit p:hover {
+            text-decoration: underline;
+        }
+
+        .kala .foo {
+            margin-left: 27px;
+            margin-top: 10px;
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+        }
+
+        .kala .engin {
+            margin-left: 27px;
+            margin-top: 10px;
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+        }
+
+        .recent p {
+            margin-left: 27px;
+            margin-top: 17px;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+        }
+
+        .spak button {
+            font-size: 16px;
+            font-family: system-ui;
+            font-weight: 600;
+            color: blue;
+            background-color: white;
+            border-radius: 60px;
+            height: 30px;
+            margin-left: 20px;
+            margin-top: 5px;
+            width: 130px;
+            border: 1.5px solid blue;
+        }
+
+        .spak button:hover {
+            background-color: RGBA(55, 143, 233, 0.1);
+        }
+
+        .stack img {
+            width: 158px;
+            z-index: -2;
+            border-radius: 8px;
+            height: 60px;
+            border-bottom-left-radius: 0px;
+            border-bottom-right-radius: 0px;
+        }
+
+        .money img {
+            width: 100px;
+            /* height: 100px; */
+            border-radius: 50%;
+            margin-left: 35px;
+            margin-top: -57px;
+        }
+
+        .data .aspire {
+            margin-left: 27px;
+            margin-top: 10px;
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+        }
+
+        .data .pros {
+            margin-left: 27px;
+            margin-top: 10px;
+            font-size: 14px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+        }
+
+        .frame img {
+            margin-right: 50px;
+            /* width: 130px; */
+            margin-top: 20px;
+            border-radius: 12px;
+        }
+
+        .feedback {
+            width: 90%;
+            margin-left: 15px;
+            margin-top: 15px;
+            border-radius: 12px;
+            height: 62vh;
+            border-radius: 2px solid whitesmoke;
+            background-color: white;
+        }
+
+        .your h2 {
+            margin-top: 30px;
+            margin-left: 20px;
+            font-size: 16px;
+            font-weight: 600;
+            font-family: system-ui;
+        }
+
+        .amish {
+            display: flex;
+        }
+
+        .amish img {
+            border-radius: 50%;
+            width: 50px;
+            margin-left: 15px;
+            margin-top: 20px;
+        }
+
+        .amish p {
+            margin-top: 22px;
+            margin-left: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;
+        }
+        .amish .exect{
+            margin-top: 3px ;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+        }
+        .plus .pin{
+            /* display: flex; */
+            border-radius: 60px;
+            margin-left: 70px;
+            width: 100px;
+            font-size: 16px ;
+            font-family: system-ui;
+            font-weight: 600 ;
+            border: 1.7px solid black;
+            height: 35px;
+            background-color: white;
+        }
+        .plus .pin:hover{
+            border: 2px solid black;
+            background-color: RGBA(140, 140, 140, 0.1);
+        }
+        .pin img{
+            padding-bottom: -7px;
+        }
+        .lon{
+            display: flex;
+        }
+        .lon img{
+            border-radius: 50%;
+            width: 50px;
+            margin-left: 15px;
+            margin-top: 20px;
+        }
+        .lon p{
+            margin-top: 22px;
+            margin-left: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui; 
+        }
+        .lon .drive{
+            margin-top: 3px ;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+        }
+        .company{
+            display: flex;
+        }
+        .company img{
+            width: 50px;
+            margin-left: 15px;
+            margin-top: 20px;
+        }
+        .company p{
+            margin-top: 22px;
+            margin-left: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            font-family: system-ui;  
+        }
+        .company .high{
+            margin-top: 3px ;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: rgb(0, 0, 0, 0.6);
+        }
+        .icons .mine {
+            text-decoration: none;
+        }
+
+        .mine img {
+            width: 25px;
+            border-radius: 50%;
+            /* margin-left: 5px; */
+
+        }
+
+        .mine p {
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 400;
+            font-family: system-ui;
+            color: RGBA(0, 0, 0, 0.9);
+        }
+        
+    </style>
+</head>
+
+<body>
+    <main>
+        <div class="mydiv">
+            <nav>
+                <div class="board">
+                    <img src="download link.png" alt="">
+                    <input type="text" placeholder="Search">
+
+                </div>
+                <div class="icons">
+                    <a href="" class="home">
+                        <span class="material-symbols-outlined" style="color: black;">home</span>
+                        <p>Home</p>
+                    </a>
+                    <a href="Network.html" class="text">
+                        <span class="material-symbols-outlined">supervisor_account</span>
+                        <p>My network</p>
+                    </a>
+
+
+                    <a href="" class="text">
+                        <span class="material-symbols-outlined">business_center</span>
+                        <p>Jobs</p>
+                    </a>
+
+                    <a href="" class="text">
+                        <span class="material-symbols-outlined">sms</span>
+                        <p>Messaging</p>
+                    </a>
+
+                    <a href="" class="text">
+                        <span class="material-symbols-outlined">notifications</span>
+                        <p>Notification</p>
+                    </a>
+                    <a href="" class="mine">
+                        <img src="picture.jpeg" alt="">
+                        <p>Me</p>
+                    </a>
+                    <a href="" class="buss">
+                        <span class="material-symbols-outlined">apps</span>
+                        <p>For Business</p>
+                    </a>
+                    <a href="" class="getbox">
+                        <span class="material-symbols-outlined" style="color: orange;">check_box_outline_blank</span>
+                        <p>Try Premium for NGN0</p>
+                    </a>
+
+                </div>
+            </nav>
+
+        </div>
+        <div class="bigdiv">
+            <section class="section1">
+                <div class="parent">
+                    <div class="first-image">
+                        <img src="download.jpg" alt="">
+                    </div>
+                    <div class="second-image">
+                        <img src="picture.jpeg" alt="">
+                    </div>
+                    <div class="bio">
+                        <h3>Victor Ifeanyi</h3>
+                        <p>Student at SUMAL FOODS LIMITED</p>
+                        <hr>
+                    </div>
+                    <div class="phrase">
+                        <span>
+                            <p class="one">Connection</p>
+                            <p class="two">Connect with alumni</p>
+                            <hr>
+                        </span>
+                    </div>
+                    <div class="lastdiv">
+                        <h3>Grow professionally with Premium</h3>
+                        <span>Try 1month with NGNG</span>
+                        <hr>
+                    </div>
+                    <div class="save">
+                        <span class="material-symbols-outlined">bookmark</span>
+                        <span><a href="" class="item">Saved items</a></span>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="press">
+                        <!-- <span class="material-symbols-outlined">add</span> -->
+                        <span class="exit">
+                            <h2 class="bit">Group</h2>
+                            <h2 class="bit">Events</h2>
+                            <h2 class="bit">Followed Hashtag</h2>
+                            <hr>
+                        </span>
+
+
+                    </div>
+                    <div class="disc">
+                        <h3>Discover more</h3>
+                    </div>
+                </div>
+            </section>
+            <section class="section2">
+                <div class="second">
+                    <div class="more">
+                        <img src="picture.jpeg" alt="">
+                        <button><span>Start a post, try writing with AI</span></button>
+                    </div>
+                    <div class="logo">
+                        <div class="mode">
+                            <span class="material-symbols-outlined">imagesmode</span>
+                            <span class="Media">Media</span>
+                        </div>
+                        <div class="calendar">
+                            <span class="material-symbols-outlined">calendar_month</span>
+                            <span class="Media">Event</span>
+                        </div>
+                        <div class="news">
+                            <span>
+                                <span class="material-symbols-outlined">newsmode</span>
+                                <span class="art">Write article</span>
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+                <div class="career">
+                    <div class="graph">
+                        <div class="port">
+                            <img src="job_vacancies_in_nigeria_logo.jpeg" alt="">
+                            <span>
+                                <p class="niger">Career Opportunities In Nigeria</p>
+                                <p class="num">735,960 followers</p>
+                                <!-- <p class="hour">7h.</p> -->
+                            </span>
+
+                        </div>
+                        <div class="hire">
+                            <p class="high">Hiring NG</p>
+                        </div>
+                        <div class="field">
+                            <p class="sales">Field Sales Agents at Renmoney Microfinance Bank</p>
+                            <span>...see more</span>
+                        </div>
+                        <div class="coment">
+                            <div class="next">
+                                <img src="thumb_up_22dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                                <p>4</p>
+                            </div>
+                            <div class="tip">
+                                <span class="bad">1 repost</span>
+
+                            </div>
+                        </div>
+
+                        <div class="cort">
+                            <hr>
+                        </div>
+                        <div class="stop">
+                            <div class="left">
+                                <img src="thumb_up_22dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                                <span>Like</span>
+                            </div>
+                            <div class="middle">
+                                <img src="comment_22dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                                <span>Comment</span>
+                            </div>
+                            <div class="upper">
+                                <img src="repeat_22dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                                <span>Repost</span>
+                            </div>
+                            <div class="send">
+                                <img src="send_22dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                                <span>Send</span>
+                            </div>
+
+                        </div>
+
+
+
+                    </div>
+                </div>
+                <div class="person">
+                    <div class="sector">
+                        <p class="lead">Victor, want even more updates?</p>
+                        <p class="face">Add these people you may know to your network, and you'll see their updates in
+                            <br> the feed.
+                        </p>
+                    </div>
+                    <div class="boxes">
+                        <section class="section4">
+                            <div class="dorcas">
+                                <img src="digital-art-men-city-futuristic-night-hd-wallpaper-preview.jpg" alt="">
+                            </div>
+                            <div class="girl">
+                                <img src="dorcasimg.jpeg" alt="">
+                            </div>
+                            <div class="names">
+                                <p>Olanike Dorcas</p>
+                            </div>
+                            <div class="profes">
+                                <span class="trol">Quality Control</span>
+                                <span class="gudy">Officer at Gudy...</span>
+                            </div>
+                            <div class="base">
+                                <p>Based on your profile</p>
+                            </div>
+                            <div class="fuck">
+                                <button><span>Connect</span></button>
+                            </div>
+                        </section>
+                        <section class="section5">
+                            <div class="dick">
+                                <img src="turtle-underwater-coral-nature-animal-937@0@i-thumb.jpg" alt="">
+                                <div class="bord">
+                                    <img src="teethgirl.jpeg" alt="">
+                                </div>
+                                <div class="shit">
+                                    <p>Omobolanle Alabi</p>
+                                </div>
+                                <div class="kala">
+                                    <span class="foo">Food science &</span>
+                                    <span class="engin">Engineering</span>
+                                </div>
+                                <div class="recent">
+                                    <p>Recently active <br>on the feed</p>
+                                </div>
+                                <div class="spak">
+                                    <button><span>Connect</span></button>
+                                </div>
+                        </section>
+                        <section class="section6">
+                            <div class="stack">
+                                <img src="Stocksy_txpc44e177ckaP000_Small_274259_optimized.jpg" alt="">
+                            </div>
+                            <div class="money">
+                                <img src="big man.jpeg" alt="">
+                            </div>
+                            <div class="names">
+                                <p>ibrahim maikano</p>
+                            </div>
+                            <div class="data">
+                                <span class="aspire">Aspiring Data</span>
+                                <span class="pros">Analyst|Process..</span>
+                            </div>
+                            <div class="base">
+                                <p>Based on your profile</p>
+                            </div>
+                            <div class="fuck">
+                                <button><span>Connect</span></button>
+                            </div>
+                        </section>
+                    </div>
+
+
+                </div>
+            </section>
+            <section class="section3">
+                <div class="frame">
+                    <img src="iphone work.png" alt="">
+                </div>
+                <div class="feedback">
+                    <div class="your">
+                        <h2>Add to your Feed</h2>
+                    </div>
+                    <div class="amish">
+                        <img src="amish.jpeg" alt="">
+                        <span>
+                            <p>AMISHA BHATT</p>
+                            <p class="exect">Human Resource Executive</p>
+                        </span>
+                        
+                    </div>
+                    <div class="plus">
+                        <button class="pin">
+                            <img src="add_22dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                            <span>Follow</span>
+                        </button>
+                    </div>
+                    <div class="lon">
+                        <img src="potrait.jpeg" alt="">
+                        <span>
+                            <p>Loretta O.</p>
+                            <p class="drive">Recruiter| Strategic HR | Driving People..</p>
+                        </span>
+                    </div>
+                    <div class="plus">
+                        <button class="pin">
+                            <img src="add_22dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                            <span>Follow</span>
+                        </button>
+                    </div>
+                    <div class="company">
+                        <img src="iwp.jpeg" alt="">
+                        <span>
+                            <p>Faculty of Engineering</p>
+                            <p class="high">Company.Higher Education </p>
+                        </span>
+                    </div>
+                    <div class="plus">
+                        <button class="pin">
+                            <img src="add_22dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                            <span>Follow</span>
+                        </button>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+</body>
+
+</html>
